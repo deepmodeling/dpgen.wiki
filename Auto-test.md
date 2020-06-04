@@ -2,6 +2,8 @@ Suppose that we have a potential (can be DFT, DP, MEAM ...), `autotest` helps us
 
 A property is tested in three stages: `initialize`, `run` and `analysis`. `initialize` prepare all computational tasks that are needed to calculate the property. For example to calculate EOS, `autotest` prepare a series of tasks, each of which has a scaled configuration with certain volume, and all necessary input files necessary for starting a VAPS or LAMMPS relaxation. `run` sends all the computational tasks to remote computational resources defined in a machine configuration file like `machine.json`, and automatically collect the results when remote calculations finish. `analysis` calculate the desired property from the collected results.
 
+Yuzhi : Maybe we can use the terminology `make run post`.
+
 ### Relaxation
 
 The relaxation of a structure should be carried out before calculating all other properties:
@@ -23,7 +25,17 @@ If, for some reason, the main program terminated at stage `run`, one can easily 
 	}
 }
 ```
+
+
+
 where the key `structures` provides the structures to relax. `interaction` is provided with `deepmd`, and other options are `vasp`, `eam`, `meam`...
+
+Yuzhi:
+
+We should notice that the `interaction` here should always be considered as a unified abstract class, which means that we should avoid repeating identifing which interaction we're using in the main code.
+
+
+
 The outputs of the relaxation are stored in the `mp-*/00.relaxation` directory.
 ```bash
 ls mp-*
@@ -61,6 +73,8 @@ where an example of `properties.json` is given by
 	}	
 }
 ```
+
+
 The `dpgen` packed all `eos` and `elastic` task and sends them to corresponding computational resources defined in `machine.json`. The outputs of a property, taking `eos` for example, are stored in
 ```bash
 ls mp-*/ | grep eos
@@ -94,6 +108,16 @@ with `refine.json`
 	}	
 }
 ```
+Yuzhi: 
+
+There are two circumstances which should be discriminated: 
+
+1. An autotest process is terminated by some reason, but user want to continue.
+2. User wants a new setting and restart all process. 
+
+This can be done by setting a keyword : "continue": False, and previous outputs should be renamed with a suffix "bk.000x" like `dpgen init`.
+
+
 
 ### Configuration filter
 
@@ -111,4 +135,3 @@ Some times the configurations automatically generated are problematic. For examp
 	}	
 }
 ```
-
