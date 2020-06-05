@@ -29,7 +29,7 @@ Specific functions:
         The tasks directory will be named as path_to_work/task.xxxxxx
         IMPORTANT: handel the case when the directory exists.
 2. Property.cmpt :  Compute the property. 
-3. Interaction.make_input_file(Property.task_type): Prepare input files for a computational task using this  interaction.
-        For example, the VASP interaction prepares INCAR.
-        LAMMPS interaction (including DeePMD, MEAM...) prepares in.lammps.
-        The parameter of this interaction will be stored in 'output_dir/interaction.json'
+3. Task.make_input_file(Property.task_type): Prepare input files for a computational task.
+        For example, the VASP prepares INCAR.
+        LAMMPS (including DeePMD, MEAM...) prepares in.lammps.
+        The parameter of this task will be stored in 'output_dir/task.json'
