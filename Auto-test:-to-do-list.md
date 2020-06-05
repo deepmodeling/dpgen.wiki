@@ -18,7 +18,7 @@ Property
 
 
 
-Interaction:
+Task:
 - VASP
 - DEEPMD_LMP
 - MEAM_LMP
