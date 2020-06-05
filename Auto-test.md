@@ -19,7 +19,7 @@ If, for some reason, the main program terminated at stage `run`, one can easily 
 		"type":		"deepmd",
 		"model":	"frozen_model.pb",
                 "type_map":     {"Al": 0, "Mg": 1}
-	}
+	},
 	"relaxation": {
 	}
 }
@@ -55,7 +55,7 @@ where an example of `properties.json` is given by
 		"incar":	"vasp_input/INCAR",
 		"potcar_prefix":"vasp_input",
 		"potcars":	{"Al": "POTCAR.al", "Mg": "POTCAR.mg"}
-	}
+	},
 	"properties": {
 		"eos" : {
 			"vol_start":	10,
@@ -76,6 +76,7 @@ The `dpgen` packed all `eos` and `elastic` task and sends them to corresponding 
 ls mp-*/ | grep eos
 mp-1/eos_00  mp-2/eos_00  mp-3/eos_00
 ```
+where `00` are suffix of the task.
 
 ### Refine the calculation of a property
 
@@ -89,7 +90,8 @@ with `refine.json`
 {
 	"properties": {
 		"eos" : {
-			"init_from":	"00",
+			"init_from_suffix":	"00",
+                        "output_suffix":        "01",
 			"vol_start":	10,
 			"vol_end":	30,
 			"vol_step":	0.5
