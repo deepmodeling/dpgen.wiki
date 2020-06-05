@@ -1,8 +1,8 @@
 For the implementation, one should do :
-0. Clearly know the input/output of the function/class. How to handle exceptions.
-1. Finish coding
-2. Provide Unittest
-3. Provide Document: what does the user provide in each section of the parameter file (json format)
+1. Clearly know the input/output of the function/class. How to handle exceptions.
+2. Finish coding
+3. Provide Unittest
+4. Provide Document: what does the user provide in each section of the parameter file (json format)
 
 common.py
 - make_*
