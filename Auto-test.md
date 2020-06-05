@@ -61,7 +61,7 @@ where an example of `properties.json` is given by
 			"vol_start":	10,
 			"vol_end":	30,
 			"vol_step":	0.5
-		}
+		},
 		"elastic" : {
 			"norm_deform":	2e-2,
 			"shear_deform": 5e-2
@@ -87,13 +87,6 @@ dpgen autotest run refine.json machine.json
 with `refine.json`
 ```json
 {
-	"structures":	"confs/mp-*",
-	"interaction": {
-		"type":		"vasp",
-		"incar":	"vasp_input/INCAR.refine",
-		"potcar_prefix":"vasp_input",
-		"potcars"	["POTCAR"]
-	}
 	"properties": {
 		"eos" : {
 			"init_from":	"00",
