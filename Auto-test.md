@@ -54,7 +54,7 @@ where an example of `properties.json` is given by
 		"type":		"vasp",
 		"incar":	"vasp_input/INCAR",
 		"potcar_prefix":"vasp_input",
-		"potcars"	{"Al": "POTCAR.al", "Mg": "POTCAR.mg"}
+		"potcars":	{"Al": "POTCAR.al", "Mg": "POTCAR.mg"}
 	}
 	"properties": {
 		"eos" : {
