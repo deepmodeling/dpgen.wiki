@@ -2,8 +2,6 @@ Suppose that we have a potential (can be DFT, DP, MEAM ...), `autotest` helps us
 
 A property is tested in three stages: `make`, `run` and `post`. `make` prepare all computational tasks that are needed to calculate the property. For example to calculate EOS, `autotest` prepare a series of tasks, each of which has a scaled configuration with certain volume, and all necessary input files necessary for starting a VAPS or LAMMPS relaxation. `run` sends all the computational tasks to remote computational resources defined in a machine configuration file like `machine.json`, and automatically collect the results when remote calculations finish. `post` calculates the desired property from the collected results.
 
-Yuzhi : Maybe we can use the terminology `make run post`.
-
 ### Relaxation
 
 The relaxation of a structure should be carried out before calculating all other properties:
@@ -19,14 +17,13 @@ If, for some reason, the main program terminated at stage `run`, one can easily 
 	"structures":	"confs/mp-*",
 	"interaction": {
 		"type":		"deepmd",
-		"model":	"frozen_model.pb"
+		"model":	"frozen_model.pb",
+                "type_map":     {"Al": 0, "Mg": 1}
 	}
 	"relaxation": {
 	}
 }
 ```
-
-
 
 where the key `structures` provides the structures to relax. `interaction` is provided with `deepmd`, and other options are `vasp`, `eam`, `meam`...
 
@@ -34,8 +31,6 @@ Yuzhi:
 
 1. We should notice that the `interaction` here should always be considered as a unified abstract class, which means that we should avoid repeating identifing which interaction we're using in the main code.
 2. The structures here should always considered as a list, and the wildcard should be supported by using `glob`. Before all calculations , there is a stage where we generate the configurations.
-
-
 
 The outputs of the relaxation are stored in the `mp-*/00.relaxation` directory.
 ```bash
@@ -59,7 +54,7 @@ where an example of `properties.json` is given by
 		"type":		"vasp",
 		"incar":	"vasp_input/INCAR",
 		"potcar_prefix":"vasp_input",
-		"potcars"	["POTCAR"]
+		"potcars"	{"Al": "POTCAR.al", "Mg": "POTCAR.mg"}
 	}
 	"properties": {
 		"eos" : {
