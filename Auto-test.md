@@ -56,17 +56,19 @@ where an example of `properties.json` is given by
 		"potcar_prefix":"vasp_input",
 		"potcars":	{"Al": "POTCAR.al", "Mg": "POTCAR.mg"}
 	},
-	"properties": {
-		"eos" : {
+	"properties": [
+		{
+                        "type":         "eos",
 			"vol_start":	10,
 			"vol_end":	30,
 			"vol_step":	0.5
 		},
-		"elastic" : {
+		{
+                        "type":         "elastic",
 			"norm_deform":	2e-2,
 			"shear_deform": 5e-2
 		}
-	}	
+        ]
 }
 ```
 
