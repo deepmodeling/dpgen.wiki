@@ -5,9 +5,9 @@ For the implementation, one should do :
 3. Provide Document: what does the user provide in each section of the parameter file (json format)
 
 common.py
--make_*
--run_*
--post_*
+- make_*
+- run_*
+- post_*
 
 Property
 - EOS
