@@ -1,4 +1,4 @@
-There are now five task types implemented in the package: `VASP`, `DEEPMD_LMP`, `MEAM_LMP`, `EAM_FS_LMP`, and `EAM_ALLOY_LMP`. An `inter.json` file in json format containing the interaction parameters will be written in each task. The input examples of the "interaction" part of each type can be found below:
+There are now five task types implemented in the package: `VASP`, `DEEPMD_LMP`, `MEAM_LMP`, `EAM_FS_LMP`, and `EAM_ALLOY_LMP`. An `inter.json` file in json format containing the interaction parameters will be written in the directory of each task. The input examples of the `"interaction"` part of each type can be found below:
 
 ### VASP: 
     
