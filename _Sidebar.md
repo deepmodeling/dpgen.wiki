@@ -11,4 +11,4 @@
 ## Structure relaxation
 everything starts here
 
-* [Get started and input examples](https:https://github.com/deepmodeling/dpgen/wiki/Get-started-and-input-examples)
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Get-started-and-input-examples)
