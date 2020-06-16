@@ -2,7 +2,7 @@ There are now five task types implemented in the package: `VASP`, `DEEPMD_LMP`, 
 
 ### VASP: 
     
-The default of "potcar_prefix" is ""
+The default of `potcar_prefix` is "".
 ```json
 	"interaction": {
 		"type":		"vasp",
@@ -13,7 +13,7 @@ The default of "potcar_prefix" is ""
 ```
 ### DEEPMD_LMP:
 
-Only 1 model can be used in auto test at one working directory and the default "deepmd_version" is "0.12"
+Only 1 model can be used in auto test in one working directory and the default `deepmd_version` is "0.12".
 
 ```json
 	"interaction": {
