@@ -6,6 +6,7 @@
 * [Task type](https://github.com/deepmodeling/dpgen/wiki/Task-type)
 
 
-## Structure relaxation: everything starts here
+## Structure relaxation
+everything starts here
 
 * [Get started and input examples](https:https://github.com/deepmodeling/dpgen/wiki/Get-started-and-input-examples)
