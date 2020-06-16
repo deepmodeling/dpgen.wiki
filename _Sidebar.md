@@ -15,3 +15,8 @@ everything starts here
 * [Step 1: make](https://github.com/deepmodeling/dpgen/wiki/Step-1:-make)
 * [Step 2: run](https://github.com/deepmodeling/dpgen/wiki/Step-2:-run)
 * [Step 3: post](https://github.com/deepmodeling/dpgen/wiki/Step-3:-post)
+
+## EOS
+equation of state
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/EOS:-get-started-and-input-examples)
