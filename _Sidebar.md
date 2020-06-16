@@ -11,10 +11,10 @@
 ## Structure relaxation
 everything starts here
 
-* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Get-started-and-input-examples)
-* [Step 1: make](https://github.com/deepmodeling/dpgen/wiki/Step-1:-make)
-* [Step 2: run](https://github.com/deepmodeling/dpgen/wiki/Step-2:-run)
-* [Step 3: post](https://github.com/deepmodeling/dpgen/wiki/Step-3:-post)
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Relaxation:-get-started-and-input-examples)
+* [Relaxation: make](https://github.com/deepmodeling/dpgen/wiki/Relaxation:-make)
+* [Relaxation: run](https://github.com/deepmodeling/dpgen/wiki/Relaxation:-run)
+* [Relaxation: post](https://github.com/deepmodeling/dpgen/wiki/Relaxation:-post)
 
 ## EOS
 equation of state
