@@ -20,7 +20,7 @@ All the property tests should be based on the equilibrium state calcuated either
 	}
 }
 ```
-For VASP relaxation and all the property calculations, **the initial INCAR file must be given by user** and the package would change the `ISIF` and `NSW` parameter according to the property type. Besides, users can also apply the parameter in the `relaxation` part to make the final change on INCAR.
+For VASP relaxation and all the property calculations, **the initial INCAR file must be given by user** and the package would change the `ISIF` and `NSW` parameter according to the property type. Besides, users can also apply the parameter in the `relaxation` part to make the final changes on INCAR.
 
 #### An example of the input file for relaxation by LAMMPS:
 
@@ -41,6 +41,6 @@ For VASP relaxation and all the property calculations, **the initial INCAR file 
 	}
 }
 ```
-For LAMMPS relaxation and all the property calculations, **package will help to generate `in.lammps` file for user automatically** according to the property type. Users can also apply the parameter in the `relaxation` part to make the final change the `minimize` setting (`minimize etol fool maxiter maxeval`) in `in.lammps` and `change_box` means whether to shift the size and shape of the box in minimization. For further information on the LAMMPS minimization, we refer users to [minimize command](https://lammps.sandia.gov/doc/minimize.html).
+For LAMMPS relaxation and all the property calculations, **package will help to generate `in.lammps` file for user automatically** according to the property type. Users can also apply the parameter in the `relaxation` part to make the final changes in the `minimize` setting (`minimize etol fool maxiter maxeval`) in `in.lammps` and `change_box` means whether to shift the size and shape of the box in minimization. For further information on the LAMMPS minimization, we refer users to [minimize command](https://lammps.sandia.gov/doc/minimize.html).
 
 
