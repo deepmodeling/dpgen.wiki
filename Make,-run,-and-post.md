@@ -1,4 +1,4 @@
-There are three operations in Auto test package, namely `make`, `run`, and `post`.
+There are three operations in auto test package, namely `make`, `run`, and `post`.
 
 ### Make
 The `INCAR`, `POSCAR`, `POTCAR` input files for VASP or `in.lammps`, `conf.lmp`, and the interatomic potential files for LAMMPS will exist in the directory `confs/mp-*/relaxation` for relaxation or `confs/mp-*/eos_00/task.[0-9]*[0-9]` for EOS. The `machine.json` file is not needed for `make`. Example: 
