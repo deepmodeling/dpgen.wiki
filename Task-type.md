@@ -1,6 +1,6 @@
-There are now five task types implemented in the package: `VASP`, `DEEPMD_LMP`, `MEAM_LMP`, `EAM_FS_LMP`, and `EAM_ALLOY_LMP`. The input examples of the "interaction" part of each type can be found below:
+There are now five task types implemented in the package: `VASP`, `DEEPMD_LMP`, `MEAM_LMP`, `EAM_FS_LMP`, and `EAM_ALLOY_LMP`. An `inter.json` file in json format containing the interaction parameters will be written in each task. The input examples of the "interaction" part of each type can be found below:
 
-### 1. VASP: 
+### VASP: 
     
 The default of "potcar_prefix" is ""
 ```json
@@ -11,7 +11,7 @@ The default of "potcar_prefix" is ""
 		"potcars":	{"Al": "POTCAR.al", "Mg": "POTCAR.mg"}
 	}
 ```
-### 2. DEEPMD_LMP:
+### DEEPMD_LMP:
 
 Only 1 model can be used in auto test at one working directory and the default "deepmd_version" is "0.12"
 
@@ -23,7 +23,7 @@ Only 1 model can be used in auto test at one working directory and the default "
                 "deepmd_version":"0.12"
 	}
 ```
-### 3. MEAM_LMP:
+### MEAM_LMP:
 Please make sure the meamc package has already been installed in LAMMPS
 ```json
 	"interaction": {
@@ -32,7 +32,7 @@ Please make sure the meamc package has already been installed in LAMMPS
 		"type_map":      {"Al": 1, "Mg": 2}
 	}
 ```
-### 4 & 5. EAM_FS_LMP & EAM_ALLOY_LMP:
+### EAM_FS_LMP & EAM_ALLOY_LMP:
 Please make sure the MANYBODY package has already been installed in LAMMPS
 ```json
 	"interaction": {
@@ -41,3 +41,4 @@ Please make sure the MANYBODY package has already been installed in LAMMPS
 		"type_map":      {"Al": 1, "Mg": 2}
 	}
 ```
+ 
