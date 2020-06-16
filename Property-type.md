@@ -1,0 +1,1 @@
+Now the supported property types are `EOS`, `Elastic`, `Vacancy`, `Interstitial`, and `Surface`. Before property tests, `relaxation` should be done first or the corresponding directory should be provided.
