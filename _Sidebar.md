@@ -2,8 +2,10 @@
 * [Overview of auto test](https://github.com/deepmodeling/dpgen/wiki/Auto-test)
 * [Autotest: to do list](https://github.com/deepmodeling/dpgen/wiki/Auto-test:-to-do-list)
 
-## Task type
+## Main components
 * [Task type](https://github.com/deepmodeling/dpgen/wiki/Task-type)
+* [Property type](https://github.com/deepmodeling/dpgen/wiki/Property-type)
+* [Make, run, and post]
 
 
 ## Structure relaxation
