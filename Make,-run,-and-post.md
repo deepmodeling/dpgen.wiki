@@ -1,7 +1,7 @@
 There are three operations in auto test package, namely `make`, `run`, and `post`.
 
 ### Make
-The `INCAR`, `POSCAR`, `POTCAR` input files for VASP or `in.lammps`, `conf.lmp`, and the interatomic potential files for LAMMPS will exist in the directory `confs/mp-*/relaxation` for relaxation or `confs/mp-*/eos_00/task.[0-9]*[0-9]` for EOS. The `machine.json` file is not needed for `make`. Example: 
+The `INCAR`, `POSCAR`, `POTCAR` input files for VASP or `in.lammps`, `conf.lmp`, and the interatomic potential files for LAMMPS will be generated in the directory `confs/mp-*/relaxation` for relaxation or `confs/mp-*/eos_00/task.[0-9]*[0-9]` for EOS. The `machine.json` file is not needed for `make`. Example: 
 ```bash
 dpgen autotest make equi.json 
 ```
@@ -13,7 +13,7 @@ dpgen autotest run properties.json machine.json
 ```
 
 ### Post
-The post process of calculation results would be performed. `result.json` in json format and `result.out` in txt format will exist in `confs/mp-*/relaxation` for relaxation or `confs/mp-*/eos_00` for EOS. The `machine.json` file is also not needed for `make`. Example:
+The post process of calculation results would be performed. `result.json` in json format will be generated in `confs/mp-*/relaxation` for relaxation and `result.json` in json format and `result.out` in txt format in `confs/mp-*/eos_00` for EOS. The `machine.json` file is also not needed for `post`. Example:
 ```bash
 dpgen autotest post equi.json 
 ```
