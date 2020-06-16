@@ -1,18 +1,11 @@
-## [Task type] (https://github.com/deepmodeling/dpgen/wiki/Task-type)
+## Guidelines
+* [Overview of auto test](https://github.com/deepmodeling/dpgen/wiki/Auto-test)
+* [Autotest: to do list](https://github.com/deepmodeling/dpgen/wiki/Auto-test:-to-do-list)
+
+## Task type
+* [Task type](https://github.com/deepmodeling/dpgen/wiki/Task-type)
 
 
-## Migration Guide
+## Structure relaxation: everything starts here
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
-
-## Communication
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
-
-## Information
-
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Get started and input examples](https:https://github.com/deepmodeling/dpgen/wiki/Get-started-and-input-examples)
