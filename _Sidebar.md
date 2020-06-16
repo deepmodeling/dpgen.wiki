@@ -5,7 +5,7 @@
 ## Main components
 * [Task type](https://github.com/deepmodeling/dpgen/wiki/Task-type)
 * [Property type](https://github.com/deepmodeling/dpgen/wiki/Property-type)
-* [Make, run, and post]
+* [Make, run, and post](https://github.com/deepmodeling/dpgen/wiki/Make,-run,-and-post)
 
 
 ## Structure relaxation
