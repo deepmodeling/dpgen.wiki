@@ -1,7 +1,7 @@
 Let's say the directories storing structures are `confs/mp-*`. For single element system, if `POSCAR` doesn't exist in the directories: `mp-fcc`, `mp-hcp`, `mp-dhcp`, `mp-bcc`, `mp-diamond`, and `mp-sc`, the package will automatically generate the standard crystal structures **`fcc`**, **`hcp`**, **`dhcp`**, **`bcc`**, **`diamond`**, and **`sc`** in the directories above, respectively. In other conditions and for multi-component system (more than 1), if `POSCAR` doesn't exist, the package will terminate and print the error **`no configuration for autotest`**.
 
 ### VASP relaxation
-Take the input example of AlMg in the previous section, when we do `make`, the following files would exist:
+Take the input example of AlMg in the previous section, when we do `make`, the following files would be generated:
 
 **POSCAR**: After ensuring `POSCAR` file exists in every `confs/mp-*`, the `confs/mp-*/relaxation` directory would be built and when we do
 ```bash
@@ -13,16 +13,16 @@ POSCAR -> ../POSCAR
 ```
 indicating the `confs/mp-*/relaxation/POSCAR` links to `confs/mp-*/POSCAR`.
 
-**POTCAR**: `confs/mp-*/relaxation/POTCAR` should contain sequentially `vasp/input/POTCAR.al` and `vasp/input/POTCAR.mg`. **Please pay attention to the element sequence in POTCAR**.
+**POTCAR**: `confs/mp-*/relaxation/POTCAR` should contain sequentially the content of `vasp/input/POTCAR.al` and `vasp/input/POTCAR.mg`. **Please pay attention to the element sequence in POTCAR**.
 
 **INCAR**: The initial INCAR file **needs to be** provided by the user and `KSPACING` parameter **must be provided** to help generate `KPOINTS` file. Besides, users can also apply the parameter in the relaxation part to make the final changes on INCAR.
 
 ### LAMMPS relaxation
-Take the deepmd example of AlMg in the previous section, when we do `make`, the following files would exist:
+Take the deepmd example of AlMg in the previous section, when we do `make`, the following files would be generated:
 
-**conf.lmp**: the input configuration file for lammps converted from poscar would exist as `confs/mp-*/relaxation/conf.lmp`.
+**conf.lmp**: the input configuration for lammps converted from poscar would exist as `confs/mp-*/relaxation/conf.lmp`.
 
-**in.lammps**: the package would generate the follow `confs/mp-*/relaxation/in.lammps` and we refer the user to the further information of [fix box/relax](https://lammps.sandia.gov/doc/fix_box_relax.html) function in lammps:
+**in.lammps**: the package would generate the following `confs/mp-*/relaxation/in.lammps` and we refer the user to the further information of [fix box/relax](https://lammps.sandia.gov/doc/fix_box_relax.html) function in lammps:
 
 ```txt
 clear
