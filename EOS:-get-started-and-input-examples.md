@@ -21,3 +21,5 @@ Equation Of State (EOS) here calculate the energies of the most stable structure
         ]
 }
 ```
+
+`vol_start` is the starting volume per atom in Å^3/atom, `vol_step` is the increasing step of volume and the biggest volume is smaller than `vol_end`. In the above example, 40 tasks would be generated as `task.000000` to `task.000039` with the volume `10.00, 10.50, 11.00, ..., 29.50` Å^3/atom.
