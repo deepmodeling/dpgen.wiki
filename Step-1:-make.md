@@ -18,13 +18,56 @@ Take the input example of AlMg in the previous section
 **INCAR**: The initial INCAR file needs to be provided by the user and `KSPACING` parameter must be provided to help generate `KPOINTS` file. Besides, users can also apply the parameter in the relaxation part to make the final change on INCAR.
 
 ### LAMMPS relaxation
-Take the deepmd example of AlMg in the previous section, 
+Take the deepmd example of AlMg in the previous section
 
 **conf.lmp**: the input configuration file for lammps converted from poscar would exist as `confs/mp-*/relaxation/conf.lmp`.
 
 **in.lammps**: the package would generate the follow `confs/mp-*/relaxation/in.lammps` as:
 
 ```txt
+clear
+units 	metal
+dimension	3
+boundary	p	p    p
+atom_style	atomic
+box         tilt large
+read_data   conf.lmp
+mass            1 1
+mass            2 1
+neigh_modify    every 1 delay 0 check no
+pair_style deepmd frozen_model.pb
+pair_coeff
+compute         mype all pe
+thermo          100
+thermo_style    custom step pe pxx pyy pzz pxy pxz pyz lx ly lz vol c_mype
+dump            1 all custom 100 dump.relax id type xs ys zs fx fy fz
+min_style       cg
+fix             1 all box/relax iso 0.0
+minimize        1.000000e-12 1.000000e-06 5000 500000
+fix             1 all box/relax aniso 0.0
+minimize        1.000000e-12 1.000000e-06 5000 500000
+variable        N equal count(all)
+variable        V equal vol
+variable        E equal "c_mype"
+variable        tmplx equal lx
+variable        tmply equal ly
+variable        Pxx equal pxx
+variable        Pyy equal pyy
+variable        Pzz equal pzz
+variable        Pxy equal pxy
+variable        Pxz equal pxz
+variable        Pyz equal pyz
+variable        Epa equal ${E}/${N}
+variable        Vpa equal ${V}/${N}
+variable        AA equal (${tmplx}*${tmply})
+print "All done"
+print "Total number of atoms = ${N}"
+print "Final energy per atoms = ${Epa}"
+print "Final volume per atoms = ${Vpa}"
+print "Final Base area = ${AA}"
+print "Final Stress (xx yy zz xy xz yz) = ${Pxx} ${Pyy} ${Pzz} ${Pxy} ${Pxz} ${Pyz}"
+```
 
+**interatomic potential model**: the `frozen_model.pb` in `confs/mp-*/relaxation/` would link to the `frozen_model.pb` file given in the input.
 
 
