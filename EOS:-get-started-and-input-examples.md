@@ -16,7 +16,8 @@ Equation Of State (EOS) here calculates the energies of the most stable structur
                         "type":         "eos",
 			"vol_start":	10,
 			"vol_end":	30,
-			"vol_step":	0.5
+			"vol_step":	0.5,
+                        "change_box":   True
 		}
         ]
 }
