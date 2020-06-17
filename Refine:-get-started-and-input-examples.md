@@ -23,4 +23,4 @@ In some cases, we want to refine the the calculation of a property based on prev
 }
 ```
 
-In this EOS example, `refine` would output the results to `eos_01` based on the previous results in `eos_00`. The parameter for example `ediff`, `ediffg`, `kspacing`, and `encut` can be added in the `properties` part to quickly start the `refine` calculation.
+In this EOS example, `refine` would output the results to `eos_01` based on the previous results in `eos_00`. The parameter for example `ediff`, `ediffg`, `kspacing`, and `encut` can be added in the `properties` part to quickly start the `refine` calculation. It should be noted that the current parameter for example `vol_start`, `vol_end`, and `vol_step` **must stay the same with previous calculations** to avoid the inconsistency of the task number.
