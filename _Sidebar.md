@@ -20,3 +20,4 @@ everything starts here
 equation of state
 
 * [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/EOS:-get-started-and-input-examples)
+* [EOS: make](https://github.com/deepmodeling/dpgen/wiki/EOS:-make)
