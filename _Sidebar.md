@@ -23,3 +23,22 @@ equation of state
 * [EOS: make](https://github.com/deepmodeling/dpgen/wiki/EOS:-make)
 * [EOS: run](https://github.com/deepmodeling/dpgen/wiki/EOS:-run)
 * [EOS: post](https://github.com/deepmodeling/dpgen/wiki/EOS:-post)
+
+## Refine and Reproduce
+
+### Refine
+Universal for all property tests
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Refine:-get-started-and-input-examples)
+* [Refine: make](https://github.com/deepmodeling/dpgen/wiki/Refine:-make)
+* [Refine: run](https://github.com/deepmodeling/dpgen/wiki/Refine:-run)
+* [Refine: post](https://github.com/deepmodeling/dpgen/wiki/Refine:-post)
+
+### Reproduce
+Universal for all property tests except for `elastic`
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-get-started-and-input-examples)
+* [Reproduce: make](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-make)
+* [Reproduce: run](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-run)
+* [Reproduce: post](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-post)
+
