@@ -1,4 +1,4 @@
-Equation Of State (EOS) here calculate the energies of the most stable structures as a function of volume. Users can refer to Figure 4 of the [dpgen paper](https://www.sciencedirect.com/science/article/pii/S001046552030045X?via%3Dihub) for more information of EOS.
+Equation Of State (EOS) here calculates the energies of the most stable structures as a function of volume. Users can refer to Figure 4 of the [dpgen JCPC paper](https://www.sciencedirect.com/science/article/pii/S001046552030045X?via%3Dihub) for more information of EOS.
 
 #### An example of the input file for EOS by VASP:
 
