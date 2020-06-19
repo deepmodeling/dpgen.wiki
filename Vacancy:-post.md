@@ -4,8 +4,8 @@ The examples of the output files `result.json` in json format and `result.out` i
 #### result.json
 ```txt
 {
-    "task.000000": [0.1, -3.302, -3.402],
-    "task.000001": [0.2, -3.416, -3.616],
+    "task.000000": [2.137  -296.162 -298.299],
+    "task.000001": [1.500  -296.799 -298.299],
     ...
 }
 ```
