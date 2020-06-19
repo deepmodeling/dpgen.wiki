@@ -17,4 +17,4 @@ Some times we want to reproduce the VASP results by LAMMPS with the same configu
 }
 ```
 
-`reprod-opt` denotes whether to do `reproduce` or not and the default value is False, `vasp_lmp_path` is the path of VASP or LAMMPS initial data to be reproduced. In this case, the VASP EOS results are storing in `vasp/confs/mp-*/eos_00` and if the directory testing deepmd potential is `deepmd`, the reproduced EOS results would be in `deepmd/confs/mp-*/eos_reprod`. 
+`reprod-opt` denotes whether to do `reproduce` or not and the default value is False. `vasp_lmp_path` is the path of VASP or LAMMPS initial data to be reproduced. In this case, the VASP EOS results are storing in `vasp/confs/mp-*/eos_00` and if the directory testing deepmd potential is `deepmd`, the reproduced EOS results would be in `deepmd/confs/mp-*/eos_reprod`. 
