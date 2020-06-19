@@ -14,8 +14,11 @@
             {
                 "type":         "interstitial",
                 "supercell":	[1, 1, 1],
-                "insert_ele":   ["Al","Mg"]
+                "insert_ele":   ["Al","Mg"],
+                "conf_filters": {"min_dist": 1.5} 
 	    }
         ]
 }
 ```
+
+We add a `conf_filters` parameter in `properties` part and this parameter can help to eliminate undesirable structure which can render rather difficult convergence in calculations. In the example above, **"min_dist": 1.5** means if the smallest atomic distance in the structure is less than 1.5 angstrom, the configuration would be eliminated and not used in calculations.
