@@ -55,7 +55,7 @@ print "Final Stress (xx yy zz xy xz yz) = ${Pxx} ${Pyy} ${Pzz} ${Pxy} ${Pxz} ${P
 
 **Step 1.** Check if `dump.relax` file exists, if not, an error would occur **"the LAMMPS calculations should output the snapshots as dump.relax"**. Then for `dump.relax` file, we can get the energy for every configuration and put them sequentially in an `energies` list.
 
-**Step 2.** The rest is similar to that in **VASP to LAMMPS**. We build the task directory based on the current task id, remove old input files, and then transfer the configuration in dump file to `POSCAR` one by one by [dpdata](https://github.com/deepmodeling/dpdata).
+**Step 2.** The rest is similar to that in **VASP to LAMMPS**. We build the task directory based on the current task id, remove old input files, and then transfer the configuration in dump file to `POSCAR` one by one by [dpdata](https://github.com/deepmodeling/dpdata). In VASP reproduce, NSW is shifted to 0.
 
 
 
