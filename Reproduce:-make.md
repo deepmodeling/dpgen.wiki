@@ -10,6 +10,47 @@ First, the package would check if the `vasp_lmp_path` exists or not. If not, an 
 
 **Step 4.** When `vasp/confs/mp-*/eos_00/task.000000` is finished, we will then repeat the above steps to `vasp/confs/mp-*/eos_00/task.000001`,...,`vasp/confs/mp-*/eos_00/task.[0-9]*[0-9]` in sequence.
 
+**Step 5.** The following is an example of `in.lammps` for LAMMPS reproduce:
+
+```txt
+clear
+units 	metal
+dimension	3
+boundary	p	p    p
+atom_style	atomic
+box         tilt large
+read_data   conf.lmp
+mass            1 1
+neigh_modify    every 1 delay 0 check no
+pair_style deepmd graph.002.pb graph.000.pb graph.003.pb graph.001.pb  out_freq 10 out_file model_devi.out
+pair_coeff
+compute         mype all pe
+thermo          100
+thermo_style    custom step pe pxx pyy pzz pxy pxz pyz lx ly lz vol c_mype
+dump            1 all custom 100 dump.relax id type xs ys zs fx fy fz
+run    0
+variable        N equal count(all)
+variable        V equal vol
+variable        E equal "c_mype"
+variable        tmplx equal lx
+variable        tmply equal ly
+variable        Pxx equal pxx
+variable        Pyy equal pyy
+variable        Pzz equal pzz
+variable        Pxy equal pxy
+variable        Pxz equal pxz
+variable        Pyz equal pyz
+variable        Epa equal ${E}/${N}
+variable        Vpa equal ${V}/${N}
+variable        AA equal (${tmplx}*${tmply})
+print "All done"
+print "Total number of atoms = ${N}"
+print "Final energy per atoms = ${Epa}"
+print "Final volume per atoms = ${Vpa}"
+print "Final Base area = ${AA}"
+print "Final Stress (xx yy zz xy xz yz) = ${Pxx} ${Pyy} ${Pzz} ${Pxy} ${Pxz} ${Pyz}"
+```
+
 ### LAMMPS to VASP
 
 **Step 1.** Check if `dump.relax` file exists, if not, an error would occur **"the LAMMPS calculations should output the snapshots as dump.relax"**. Then for `dump.relax` file, we can get the energy for every configuration and put them sequentially in an `energies` list.
