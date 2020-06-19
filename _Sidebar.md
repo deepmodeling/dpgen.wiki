@@ -42,3 +42,31 @@ Universal for all property tests except for `elastic`
 * [Reproduce: run](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-run)
 * [Reproduce: post](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-post)
 
+### Elastic
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Elastic:-get-started-and-input-examples)
+* [Elastic: make](https://github.com/deepmodeling/dpgen/wiki/Elastic:-make)
+* [Elastic: run](https://github.com/deepmodeling/dpgen/wiki/Elastic:-run)
+* [Elastic: post](https://github.com/deepmodeling/dpgen/wiki/Elastic:-post)
+
+### Vacancy
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Vacancy:-get-started-and-input-examples)
+* [Vacancy: make](https://github.com/deepmodeling/dpgen/wiki/Vacancy:-make)
+* [Vacancy: run](https://github.com/deepmodeling/dpgen/wiki/Vacancy:-run)
+* [Vacancy: post](https://github.com/deepmodeling/dpgen/wiki/Vacancy:-post)
+
+### Interstitial
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Interstitial:-get-started-and-input-examples)
+* [Interstitial: make](https://github.com/deepmodeling/dpgen/wiki/Interstitial:-make)
+* [Interstitial: run](https://github.com/deepmodeling/dpgen/wiki/Interstitial:-run)
+* [Interstitial: post](https://github.com/deepmodeling/dpgen/wiki/Interstitial:-post)
+
+### Surface
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Surface:-get-started-and-input-examples)
+* [Surface: make](https://github.com/deepmodeling/dpgen/wiki/Surface:-make)
+* [Surface: run](https://github.com/deepmodeling/dpgen/wiki/Surface:-run)
+* [Surface: post](https://github.com/deepmodeling/dpgen/wiki/Surface:-post)
+
