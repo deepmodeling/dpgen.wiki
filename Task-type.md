@@ -24,7 +24,7 @@ The default of `potcar_prefix` is "".
 	}
 ```
 ### MEAM_LMP:
-Please make sure the [meamc package](https://lammps.sandia.gov/doc/Packages_details.html#pkg-user-meamc) has already been installed in LAMMPS.
+Please make sure the [USER-MEAMC package](https://lammps.sandia.gov/doc/Packages_details.html#pkg-user-meamc) has already been installed in LAMMPS.
 ```json
 	"interaction": {
 		"type":		 "meam",
