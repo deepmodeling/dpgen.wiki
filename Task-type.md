@@ -13,7 +13,7 @@ The default of `potcar_prefix` is "".
 ```
 ### DEEPMD_LMP:
 
-Only 1 model can be used in auto test in one working directory and the default `"deepmd_version"` is "0.12".
+**Only 1** model can be used in autotest in one working directory and the default `"deepmd_version"` is "0.12".
 
 ```json
 	"interaction": {
@@ -24,7 +24,7 @@ Only 1 model can be used in auto test in one working directory and the default `
 	}
 ```
 ### MEAM_LMP:
-Please make sure the meamc package has already been installed in LAMMPS.
+Please make sure the [meamc package](https://lammps.sandia.gov/doc/Packages_details.html#pkg-user-meamc) has already been installed in LAMMPS.
 ```json
 	"interaction": {
 		"type":		 "meam",
@@ -33,7 +33,7 @@ Please make sure the meamc package has already been installed in LAMMPS.
 	}
 ```
 ### EAM_FS_LMP & EAM_ALLOY_LMP:
-Please make sure the MANYBODY package has already been installed in LAMMPS
+Please make sure the [MANYBODY package](https://lammps.sandia.gov/doc/Packages_details.html#pkg-manybody) has already been installed in LAMMPS
 ```json
 	"interaction": {
 		"type":		 "eam_fs (eam_alloy)", 
