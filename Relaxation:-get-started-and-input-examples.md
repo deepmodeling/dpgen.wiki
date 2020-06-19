@@ -2,7 +2,7 @@ All the property tests should be based on the equilibrium state calcuated either
 
 #### An example of the input file for relaxation by VASP:
 
-```json
+```txt
 {
 	"structures":	"confs/mp-*",
 	"interaction": {
@@ -16,7 +16,7 @@ All the property tests should be based on the equilibrium state calcuated either
                "ediffg": -0.01,
                "encut": 650,
                "kspacing": 0.1,
-               "kgamma": "False",
+               "kgamma": False
 	}
 }
 ```
@@ -24,7 +24,7 @@ For VASP relaxation and all the property calculations, **the initial INCAR file 
 
 #### An example of the input file for relaxation by LAMMPS:
 
-```json
+```txt
 {
 	"structures":	"confs/mp-*",
 	"interaction": {
@@ -37,7 +37,7 @@ For VASP relaxation and all the property calculations, **the initial INCAR file 
                "ftol": 1e-6,
                "maxiter": 5000,
                "maximal": 500000,
-               "change_box": "True"
+               "change_box": True
 	}
 }
 ```
