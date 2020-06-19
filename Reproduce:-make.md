@@ -21,8 +21,9 @@ atom_style	atomic
 box         tilt large
 read_data   conf.lmp
 mass            1 1
+mass            2 1
 neigh_modify    every 1 delay 0 check no
-pair_style deepmd graph.002.pb graph.000.pb graph.003.pb graph.001.pb  out_freq 10 out_file model_devi.out
+pair_style deepmd frozen_model.pb
 pair_coeff
 compute         mype all pe
 thermo          100
