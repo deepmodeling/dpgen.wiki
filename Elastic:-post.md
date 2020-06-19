@@ -1,4 +1,4 @@
-The `ElasticTensor` module in `pymatgen.analysis.elasticity.elastic` is used to get the elastic tensor, Bv, and Gv. The mechanical properties of a crystal structure would be written in `result.json` in json format and `result.out` in txt format. The example of the output file is give below.
+The `ElasticTensor` module in [pymatgen.analysis.elasticity.elastic](https://pymatgen.org/pymatgen.analysis.elasticity.elastic.html) is used to get the elastic tensor, Bv, and Gv. The mechanical properties of a crystal structure would be written in `result.json` in json format and `result.out` in txt format. The example of the output file is give below.
 
 #### result.json
 
@@ -15,7 +15,7 @@ The `ElasticTensor` module in `pymatgen.analysis.elasticity.elastic` is used to 
 }
 ```
 
-The order of `elastic_tensor` is C11, C12, ..., C16, C21, C22, ..., C26, ..., C66 and the unit of `BV`, `GV`, `EV`, and `uv` is GPa.
+The order of `elastic_tensor` is C11, C12, ..., C16, C21, C22, ..., C26, ..., C66 and the unit of Bv, Gv, Ev, and uv is GPa.
 
 #### result.out
 
