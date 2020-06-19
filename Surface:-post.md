@@ -5,8 +5,8 @@ The examples of the output files `result.json` in json format and `result.out` i
 #### result.json
 ```txt
 {
-    [1,1,1]: [0.200  -297.099 -298.299],
-    [1,2,1]: [0.500  -296.899 -298.299],
+    [1,1,1]: [1.200  -297.099 -298.299],
+    [1,2,1]: [1.400  -296.899 -298.299],
     ...
 }
 ```
@@ -15,6 +15,6 @@ The examples of the output files `result.json` in json format and `result.out` i
 ```txt
 conf_dir: confs/mp-100/surface_00
 Miller_Indices:     Surf_E(J/m^2) EpA(eV) equi_EpA(eV)
-[1,1,1]:       0.200  -297.099 -298.299
-[1,2,1]:       0.500  -296.899 -298.299
+[1,1,1]:       1.200  -297.099 -298.299
+[1,2,1]:       1.400  -296.899 -298.299
 ```
