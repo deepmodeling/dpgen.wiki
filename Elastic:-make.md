@@ -38,3 +38,4 @@ print "Total number of atoms = ${N}"
 print "Final energy per atoms = ${Epa}"
 print "Final volume per atoms = ${Vpa}"
 print "Final Stress (xx yy zz xy xz yz) = ${Pxx} ${Pyy} ${Pzz} ${Pxy} ${Pxz} ${Pyz}"
+```
