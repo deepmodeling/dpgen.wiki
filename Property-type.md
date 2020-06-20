@@ -13,3 +13,4 @@ Now the supported property types are `EOS`, `Elastic`, `Vacancy`, `Interstitial`
 			"shear_deform": 5e-2
 		}
         ]
+```
