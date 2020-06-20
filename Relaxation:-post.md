@@ -11,5 +11,5 @@ Both of VASP and LAMMPS post will generate `confs/mp-*/relaxation/result.json` f
     "energy": -20,
     "force": [-0.005, -0.004, -0.003, -0.002, -0.005, -0.004]
 }
-
+```
 
