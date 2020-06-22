@@ -4,7 +4,7 @@ Equation of State (EOS) here calculates the energies of the most stable structur
 
 ```txt
 {
-	"structures":	"confs/mp-*",
+	"structures":	["confs/mp-*","confs/std-*","confs/test-*"],
 	"interaction": {
 		"type":		"vasp",
 		"incar":	"vasp_input/INCAR",
