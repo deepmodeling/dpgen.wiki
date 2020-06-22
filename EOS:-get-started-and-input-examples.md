@@ -2,7 +2,7 @@ Equation of State (EOS) here calculates the energies of the most stable structur
 
 #### An example of the input file for EOS by VASP:
 
-```txt
+```json
 {
 	"structures":	["confs/mp-*","confs/std-*","confs/test-*"],
 	"interaction": {
@@ -17,7 +17,7 @@ Equation of State (EOS) here calculates the energies of the most stable structur
 			"vol_start":	10,
 			"vol_end":	30,
 			"vol_step":	0.5,
-                        "change_box":   True
+                        "change_box":   true
 		}
         ]
 }
