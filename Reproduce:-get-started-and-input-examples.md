@@ -1,7 +1,7 @@
 Some times we want to reproduce the VASP results by LAMMPS with the same configurations or vice versa for cross validation. This version of auto test package can accomplish this successfully in all property types except for `Elastic`. An input example for using `DEEPMD_LMP` to reproduce the `VASP` EOS results is given as:
 ```txt
 {
-	"structures":	"confs/mp-*",
+	"structures":	["confs/mp-*","confs/std-*","confs/test-*"],
 	"interaction": {
 		"type":		 "deepmd",
 		"model":	 "frozen_model.pb", 
