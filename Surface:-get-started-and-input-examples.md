@@ -2,7 +2,7 @@
 
 #### An example of the input file for Surface by deepmd:
 
-```txt
+```json
 {
 	"structures":	"confs/mp-*",
 	"interaction": {
@@ -17,7 +17,7 @@
                 "min_vacuum_size":11,
                 "pert_xz":        0.01,
                 "max_miller":     1,
-                "static-opt":     False 
+                "static-opt":     false 
 	    }
         ]
 }
