@@ -4,7 +4,7 @@ Here we calculate the mechanical properties which include elastic constants (C11
 
 ```json
 {
-	"structures":	"confs/mp-*",
+	"structures":	["confs/mp-*","confs/std-*","confs/test-*"],
 	"interaction": {
 		"type":		"deepmd",
                 "model":        "frozen_model.pb",
