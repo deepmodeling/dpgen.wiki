@@ -4,7 +4,7 @@ All the property tests should be based on the equilibrium state calcuated either
 
 ```txt
 {
-	"structures":	"confs/mp-*",
+	"structures":	["confs/mp-*","confs/std-*","confs/test-*"],
 	"interaction": {
 		"type":		"vasp",
 		"incar":	"vasp_input/INCAR",
@@ -26,7 +26,7 @@ For VASP relaxation and all the property calculations, **the initial INCAR file 
 
 ```txt
 {
-	"structures":	"confs/mp-*",
+	"structures":	["confs/mp-*","confs/std-*","confs/test-*"],
 	"interaction": {
 		"type":		"deepmd",
                 "model":        "frozen_model.pb",
