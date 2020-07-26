@@ -89,6 +89,6 @@ Key words for **Surface**
 Key words | data structure | example | description
 ---|---|---|---
 **min_slab_size** | Int | 10 | minimum size of slab thickness
-**min_vacuum_size** | Int | 11 | minimum size of vacuume width
+**min_vacuum_size** | Int | 11 | minimum size of vacuum width
 pert_xz | Float | 0.01 | perturbation through xz direction used to compute surface energy, default = 0.01
 max_miller | Int | 2 | the maximum miller index
