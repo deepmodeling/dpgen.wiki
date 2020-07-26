@@ -16,6 +16,13 @@ everything starts here
 * [Relaxation: run](https://github.com/deepmodeling/dpgen/wiki/Relaxation:-run)
 * [Relaxation: post](https://github.com/deepmodeling/dpgen/wiki/Relaxation:-post)
 
+## Property
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/Property:-get-started-and-input-examples)
+* [Property: make](https://github.com/deepmodeling/dpgen/wiki/Property:-make)
+* [Property: run](https://github.com/deepmodeling/dpgen/wiki/Property:-run)
+* [Property: post](https://github.com/deepmodeling/dpgen/wiki/Property:-post)
+
 ## EOS
 equation of state
 
