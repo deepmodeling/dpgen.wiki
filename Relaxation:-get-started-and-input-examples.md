@@ -47,7 +47,7 @@ encut | Int | 650 | set `encut` parameter in INCAR files
 kspacing | Float | 0.1 | set `KSPACING` parameter in INCAR files
 kgamma | Boolean | false | set `KGAMMA` parameter in INCAR files
 
-#### 2.1.2 An example of the input file for relaxation by LAMMPS:
+#### An example of the input file for relaxation by LAMMPS:
 
 ```json
 {
