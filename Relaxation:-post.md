@@ -3,6 +3,7 @@ Take `deepmd` post for example:
 dpgen autotest post relaxation.json
 tree confs/std-fcc/relaxation/
 ```
+the output will be:
 ```
 confs/std-fcc/relaxation/
 |-- frozen_model.pb -> ../../../frozen_model.pb
