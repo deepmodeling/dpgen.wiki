@@ -6,7 +6,7 @@ dpgen autotest post property.json
 `reult.out:`
 
 ```
-conf_dir: /root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/eos_00
+conf_dir: /root/auto_test_example/deepmd/confs/std-fcc/eos_00
  VpA(A^3)  EpA(eV)
  14.808   -3.7194
  14.973   -3.7242
@@ -62,7 +62,7 @@ conf_dir: /root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/eos_00
 `result.out:`
 
 ```
-/root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/elastic_00
+/root/auto_test_example/deepmd/confs/std-fcc/elastic_00
  134.91   54.33   51.80    3.57   -0.00   -0.00
   54.56  134.60   51.80   -3.54    0.00    0.00
   51.91   51.91  137.02   -0.00    0.00    0.00
@@ -129,7 +129,7 @@ conf_dir: /root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/eos_00
 `result.out:`
 
 ```
-/root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/vacancy_00
+/root/auto_test_example/deepmd/confs/std-fcc/vacancy_00
 Structure: 	Vac_E(eV)  E(eV) equi_E(eV)
 [3, 3, 3]-task.000000:   0.735  -96.645 -97.380
 ```
@@ -151,7 +151,7 @@ Structure: 	Vac_E(eV)  E(eV) equi_E(eV)
 `result.out:`
 
 ```
-/root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/interstitial_00
+/root/auto_test_example/deepmd/confs/std-fcc/interstitial_00
 Insert_ele-Struct: Inter_E(eV)  E(eV) equi_E(eV)
 Al-[3, 3, 3]-task.000000:   4.023  -100.848 -104.871
 Al-[3, 3, 3]-task.000001:   2.783  -102.088 -104.871
@@ -179,7 +179,7 @@ Al-[3, 3, 3]-task.000001:   2.783  -102.088 -104.871
 `result.out:`
 
 ```
-/root/auto_test_example/0703_rehearsal/deepmd/confs/std-fcc/surface_00
+/root/auto_test_example/deepmd/confs/std-fcc/surface_00
 Miller_Indices: 	Surf_E(J/m^2) EpA(eV) equi_EpA(eV)
 [1, 1, 1]-task.000000:          0.805      -3.604   -3.745
 [2, 2, 1]-task.000001:          0.991      -3.578   -3.745
