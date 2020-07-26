@@ -1,44 +1,70 @@
-The post process of reproduce can be also divided into two types `VASP to LAMMPS` and `LAMMPS to VASP`. We will go to every task directory in `vasp_lmp_path` (`vasp_lmp_task`) and determine whether it belongs to `VASP to LAMMPS` or `LAMMPS to VASP` according to the existence of `OUTCAR` or `log.lammps`. The path of initial results, VASP energies, LAMMPS energies, and energy difference would be output in `result.out` in txt format. The number of frames in an initial VASP or LAMMPS task directory and the reproduce energy error would be written in json format in `result.json`. The energy difference for the last frame in initial `OUTCAR` or `log.lammps` is always zero to remove the effect of the energy shift between VASP and LAMMPS. After the results are output, the total frame number in VASP and LAMMPS format would be checked. If they are not equal to each other, an error would occur **"lammps tasks reproduced not equal to vasp"**.
+```bash
+dpgen autotest post reproduce.json
+```
 
-### VASP to LAMMPS
+the output will be:
 
-Every `OUTCAR` in `vasp_lmp_task` corresponds to several tasks in the LAMMPS directory. We will first put the energies in `OUTCAR` into a list. Then we will look for the corresponding task ids and get the energies from LAMMPS output file `log.lammps`. For the energy error to be written in json format, the first frame in `OUTCAR` is always ignored in case the electronic step is not converged. 
+`result.out:`
 
-### LAMMPS to VASP
+```
+/root/auto_test_example/deepmd/confs/std-fcc/interstitial_reprod
+Reproduce: Initial_path Init_E(eV/atom)  Reprod_E(eV/atom)  Difference(eV/atom)
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.020   -3.240   -0.220
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.539   -3.541   -0.002
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.582   -3.582   -0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.582   -3.581    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.594   -3.593    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.594   -3.594    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.598   -3.597    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.600   -3.600    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.600   -3.600    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.601   -3.600    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.602   -3.601    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000000  -3.603   -3.602    0.001
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.345   -3.372   -0.027
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.546   -3.556   -0.009
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.587   -3.593   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.593   -3.599   -0.006
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.600   -3.606   -0.006
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.600   -3.606   -0.006
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.624   -3.631   -0.006
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.634   -3.640   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.637   -3.644   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.637   -3.644   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.638   -3.645   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.638   -3.645   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+.../vasp/confs/std-fcc/interstitial_00/task.000001  -3.639   -3.646   -0.007
+```
 
-Now the thing is every `dump.relax` in `vasp_lmp_task` corresponds to several tasks in the reproduce VASP directory. The rest process is very similar to above except that all the frames in `dump.relax` were used to calculate the energy error.
+the comparison of the initial and reproduced results as well as the absolute path of the initial data is recorded.
 
-### Output file format
+`result.json:`
 
-Here we give the example of the output file of `result.json` and `result.out`.
-
-### result.json
-```txt
+```json
 {
-    "vasp/confs/mp-100/eos_00/task.000000": { "nframes": 10, "error": 0.008},
-    "vasp/confs/mp-100/eos_00/task.000001": { "nframes": 12, "error": 0.006},
-    ...
-    "vasp/confs/mp-100/eos_00/task.000039": { "nframes": 15, "error": 0.004}
+    "/root/auto_test_example/vasp/confs/std-fcc/interstitial_00/task.000000": {
+        "nframes": 18,
+        "error": 0.0009738182472213228
+    },
+    "/root/auto_test_example/vasp/confs/std-fcc/interstitial_00/task.000001": {
+        "nframes": 21,
+        "error": 0.0006417039154057605
+    }
 }
 ```
 
-#### result.out
-```txt
-conf.dir: deepmd/confs/mp-100/eos_reprod
-Reproduce: Initial_path DFT_E(eV/atom)  LMP_E(eV/atom)  Difference(eV/atom)
-vasp/confs/mp-100/eos_00/task.000000  -4.268   -4.261    0.007
-vasp/confs/mp-100/eos_00/task.000000  -4.262   -4.270   -0.008
-......
-vasp/confs/mp-100/eos_00/task.000000  -4.338   -4.329    0.009
-vasp/confs/mp-100/eos_00/task.000001  -4.426   -4.436   -0.010
-......
-vasp/confs/mp-100/eos_00/task.000039  -4.203   -4.193    0.010
-```
-
-
-
-
-
-
-
-
+the error analysis corresponding to the initial data is recorded and the error of the first frame is disregarded when all the frames are considered in reproduce.
