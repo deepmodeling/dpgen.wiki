@@ -1,11 +1,11 @@
-Now the supported property types are `EOS`, `Elastic`, `Vacancy`, `Interstitial`, and `Surface`. Before property tests, `relaxation` should be done first or the relaxation results should be present in the corresponding directory `confs/mp-*/relaxation`. A file named `task.json` in json format containing the property parameter will be written in the directory of each task. Multiple property tests can be performed simultaneously and are written in the `"properties"` part of the input file. An example of `EOS` and `Elastic` tests can be given as (please refer to [EOS](https://github.com/deepmodeling/dpgen/wiki/EOS:-get-started-and-input-examples) and [Elastic](https://github.com/deepmodeling/dpgen/wiki/Elastic:-get-started-and-input-examples) for further information of the property parameters):
+Now the supported property types are `EOS`, `Elastic`, `Vacancy`, `Interstitial`, and `Surface`. Before property tests, `relaxation` should be done first or the relaxation results should be present in the corresponding directory `confs/mp-*/relaxation/relax_task`. A file named `task.json` in json format containing the property parameter will be written in the directory of each task. Multiple property tests can be performed simultaneously and are written in the `"properties"` part of the input file. An example of `EOS` and `Elastic` tests can be given as (please refer to [EOS](https://github.com/deepmodeling/dpgen/wiki/EOS:-get-started-and-input-examples) and [Elastic](https://github.com/deepmodeling/dpgen/wiki/Elastic:-get-started-and-input-examples) for further information of the property parameters):
 ```json
 "properties": [
 		{
                         "type":         "eos",
-			"vol_start":	10,
-			"vol_end":	30,
-			"vol_step":	0.5
+			"vol_start":    0.8,
+			"vol_end":	1.2,
+			"vol_step":	0.01
 		},
 		{
                         "type":         "elastic",
