@@ -1,1 +1,5 @@
-Very similar to the `run` operation of different properties except for in different directories. Please refer to that for further information.
+```bash
+nohup dpgen autotest run reproduce.json machine-ali.json > run.result 2>&1 &
+```
+
+the run process of `reproduce` is similar to before.
