@@ -1,1 +1,4 @@
-Very similar to the `run` operation of different properties except for in different directories. Please refer to the specific property type for further information.
+```bash
+nohup dpgen autotest run refine.json machine-ali.json > run.result 2>&1 &
+```
+the run process of `refine` is similar to before.
