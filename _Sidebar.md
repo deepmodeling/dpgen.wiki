@@ -23,14 +23,6 @@ everything starts here
 * [Property: run](https://github.com/deepmodeling/dpgen/wiki/Property:-run)
 * [Property: post](https://github.com/deepmodeling/dpgen/wiki/Property:-post)
 
-## EOS
-equation of state
-
-* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/EOS:-get-started-and-input-examples)
-* [EOS: make](https://github.com/deepmodeling/dpgen/wiki/EOS:-make)
-* [EOS: run](https://github.com/deepmodeling/dpgen/wiki/EOS:-run)
-* [EOS: post](https://github.com/deepmodeling/dpgen/wiki/EOS:-post)
-
 ## Refine and Reproduce
 
 ### Refine
@@ -48,6 +40,16 @@ Universal for all property tests except for `elastic`
 * [Reproduce: make](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-make)
 * [Reproduce: run](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-run)
 * [Reproduce: post](https://github.com/deepmodeling/dpgen/wiki/Reproduce:-post)
+
+## EOS
+equation of state
+
+* [Get started and input examples](https://github.com/deepmodeling/dpgen/wiki/EOS:-get-started-and-input-examples)
+* [EOS: make](https://github.com/deepmodeling/dpgen/wiki/EOS:-make)
+* [EOS: run](https://github.com/deepmodeling/dpgen/wiki/EOS:-run)
+* [EOS: post](https://github.com/deepmodeling/dpgen/wiki/EOS:-post)
+
+
 
 ### Elastic
 
