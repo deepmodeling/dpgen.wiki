@@ -17,3 +17,5 @@ confs/std-fcc/vacancy_01/
     |-- supercell.json -> ../../vacancy_00/task.000000/supercell.json
     `-- task.json
 ```
+
+an new directory `vacancy_01` would be established and the starting configuration links to previous results.
