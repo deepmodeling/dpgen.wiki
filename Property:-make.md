@@ -73,7 +73,7 @@ confs/std-fcc/elastic_00/
     `-- task.json
 ```
 
-`strain.json` records the deformation information of the corresponding task.
+`equi.stress.json` records the stress information of the equilibrium task and `strain.json` records the deformation information of the corresponding task.
 
 **Vacancy output:**
 
@@ -119,7 +119,7 @@ confs/std-fcc/interstitial_00/
     `-- task.json
 ```
 
-`supercell.json` records the supercell size information of the corresponding task and `element.out` records the inserted element type of each task.
+`element.out` records the inserted element type of each task and `supercell.json` records the supercell size information of the corresponding task.
 
 **Surface output:**
 
