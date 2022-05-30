@@ -62,6 +62,7 @@ Key words | data structure | example | description
 **vol_start** | Float | 0.9 | the starting volume related to the equilibrium structure
 **vol_end** | Float | 1.1 | the biggest volume related to the equilibrium structure
 **vol_step** | Float | 0.01 | the volume increment related to the equilibrium structure
+**vol_abs** | Boolean | false | whether to treat vol_start and vol_end as absolute volume or not (as relative volume), default = false
 
 Key words for **Elastic**
 
