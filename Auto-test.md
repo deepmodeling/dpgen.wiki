@@ -101,14 +101,6 @@ with `refine.json`
 	}	
 }
 ```
-Yuzhi: 
-
-There are two circumstances which should be discriminated: 
-
-1. An autotest process is terminated by some reason, but user want to continue.
-2. User wants a new setting and restart all process. 
-
-This can be done by setting a keyword : "continue": False, and previous outputs should be renamed with a suffix "bk.000x" like `dpgen init`.
 
 
 
